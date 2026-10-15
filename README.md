@@ -1,0 +1,1 @@
+To make your code cleaner, more maintainable, and idiomatic (using async/await instead of nested callback hell, moving hardcoded IDs to dynamic query params, and using cleaner error handling), here is the optimized approach:
